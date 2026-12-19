@@ -18,6 +18,21 @@
  ],
  "items": [
   {
+   "id": "https://famousmonsterr.github.io/kenshi/what-we-know/ru",
+   "url": "https://famousmonsterr.github.io/kenshivoice-site/#post-what-we-know-ru",
+   "title": "Что известно о Kenshi",
+   "language": "ru",
+   "content_html": "<p>Отряды переговариваются в дороге, незнакомцы говорят в барах, книги хранят историю мира, и всё это только текстом. Речи в игре нет совсем, а официальных языков текста девять, русский среди них. Голосового мода для игры не выпустил никто. Первые прототипы, показанные в августе 2026 года, остаются ранними опытами. Причина техническая. Игра работает на проприетарном движке OGRE, официальный редактор не умеет прикреплять звук к реплике, и для озвучки нужен плагин на C++. Сильные стороны проекта в другом. У игры очень преданная аудитория, и ниша пуста на всех девяти языках. Игра строго одиночная, античита в ней нет, так что мод не несёт риска бана. Поэтому Kenshi относится ко второй волне. Здесь понадобится больше инженерной работы, чем в играх раньше.</p>",
+   "date_published": "2026-12-19T12:00:00Z",
+   "tags": [
+    "game:kenshi",
+    "lang:ru",
+    "type:status",
+    "ai-generated",
+    "fan-mod"
+   ]
+  },
+  {
    "id": "https://famousmonsterr.github.io/kenshi/page-opened/ru",
    "url": "https://famousmonsterr.github.io/kenshivoice-site/#post-page-opened-ru",
    "title": "Открылась страница проекта",
@@ -27,6 +42,21 @@
    "tags": [
     "game:kenshi",
     "lang:ru",
+    "type:status",
+    "ai-generated",
+    "fan-mod"
+   ]
+  },
+  {
+   "id": "https://famousmonsterr.github.io/kenshi/what-we-know/en",
+   "url": "https://famousmonsterr.github.io/kenshivoice-site/#post-what-we-know-en",
+   "title": "What we know about Kenshi",
+   "language": "en",
+   "content_html": "<p>Squads talk on the road, strangers talk in bars, and books keep the lore, all of it as text only. The game has no speech at all, and it has nine official text languages, Russian among them. Nobody has released a voice mod for it. The first prototypes, shown in August 2026, remain early tests. The reason is technical. The game runs on the proprietary OGRE engine, the official editor cannot attach sound to a line, and a voice-over needs a C++ plugin. The strengths lie elsewhere. The audience is very loyal, and the niche is empty in all nine languages. The game is strictly single-player with no anti-cheat, so a mod carries no risk of a ban. That makes Kenshi a project for the second wave. It will take more engineering than the games before it.</p>",
+   "date_published": "2026-12-19T12:00:00Z",
+   "tags": [
+    "game:kenshi",
+    "lang:en",
     "type:status",
     "ai-generated",
     "fan-mod"
