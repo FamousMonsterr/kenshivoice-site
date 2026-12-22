@@ -1,0 +1,83 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
+  <!-- Виньетка раздела «Поддержка»: выветренные песчаные барханы, клёпаный железный столб-указатель с выцветшим флажком и фонарём, кованый дорожный ящик и запечатанное письмо. -->
+  <g stroke="#241c17" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round">
+    <rect width="800" height="500" fill="#f4ede0" stroke="none"/>
+    <!-- тёплая пыльная заря -->
+    <rect x="0" y="0" width="800" height="296" fill="#f7eedb" stroke="none"/>
+    <ellipse cx="628" cy="148" rx="150" ry="96" fill="#e08a4e" stroke="none" opacity="0.18"/>
+    <circle cx="628" cy="148" r="50" fill="#faf6ee" stroke="none" opacity="0.88"/>
+
+    <!-- дальние дюны и руина -->
+    <path d="M0 304 L120 264 L268 296 L430 248 L608 286 L800 242 V500 H0 Z" fill="#dfc7a1" stroke="none"/>
+    <path d="M0 304 L120 264 L268 296 L430 248 L608 286 L800 242" fill="none" stroke="#a68a62" stroke-width="2.4"/>
+
+    <!-- далёкий остов башни -->
+    <g opacity="0.72">
+      <polygon points="122,268 134,198 182,198 190,280" fill="#9c8a79" stroke="#4e4036" stroke-width="2.4"/>
+      <line x1="148" y1="198" x2="148" y2="174" stroke="#4e4036" stroke-width="2.4"/>
+      <line x1="168" y1="198" x2="172" y2="180" stroke="#4e4036" stroke-width="2.4"/>
+      <rect x="148" y="216" width="16" height="22" fill="#f7eedb" stroke="#4e4036" stroke-width="2"/>
+    </g>
+
+    <!-- передний бархан -->
+    <path d="M0 342 C180 318 390 364 598 334 C690 320 755 328 800 336 V500 H0 Z" fill="#e5ca9f" stroke="none"/>
+    <path d="M0 342 C180 318 390 364 598 334 C690 320 755 328 800 336" fill="none" stroke="#9e7a4a" stroke-width="3"/>
+    <path d="M0 416 C220 398 460 442 800 402 V500 H0 Z" fill="#c79e69" stroke="none" opacity="0.48"/>
+
+    <!-- клёпаный железный столб-маяк -->
+    <g>
+      <polygon points="282,424 316,424 304,358 294,358" fill="#5d7078"/>
+      <line x1="258" y1="422" x2="294" y2="356" stroke="#241c17" stroke-width="6"/>
+      <line x1="258" y1="422" x2="294" y2="356" stroke="#8ba0a8" stroke-width="2.6"/>
+      <line x1="340" y1="422" x2="304" y2="356" stroke="#241c17" stroke-width="6"/>
+      <line x1="340" y1="422" x2="304" y2="356" stroke="#8ba0a8" stroke-width="2.6"/>
+      <rect x="290" y="96" width="18" height="278" rx="3" fill="#9c411f"/>
+      <rect x="285" y="190" width="28" height="10" rx="2" fill="#5d7078"/>
+      <rect x="285" y="302" width="28" height="10" rx="2" fill="#5d7078"/>
+      <circle cx="299" cy="88" r="10" fill="#c9964c"/>
+
+      <!-- выцветший рваный флажок -->
+      <path d="M308 110 C346 106 392 126 446 116 L432 132 L456 144 L424 152 L440 166 C392 166 346 156 308 164 Z" fill="#e8dcc6"/>
+      <path d="M324 130 C354 126 382 136 410 132" fill="none" stroke="#b8986a" stroke-width="2.6"/>
+      <circle cx="366" cy="144" r="5" fill="#f7eedb" stroke="#9e7a4a" stroke-width="2"/>
+
+      <!-- поперечный кронштейн и фонарь маяка -->
+      <path d="M290 194 H218 V216" fill="none" stroke="#241c17" stroke-width="6"/>
+      <path d="M290 194 H218 V216" fill="none" stroke="#5d7078" stroke-width="2.6"/>
+      <circle cx="218" cy="242" r="46" fill="#e08a4e" stroke="none" opacity="0.22"/>
+      <circle cx="218" cy="242" r="24" fill="#e08a4e" stroke="none" opacity="0.32"/>
+      <rect x="200" y="220" width="36" height="44" rx="5" fill="#faf6ee"/>
+      <rect x="194" y="216" width="48" height="8" rx="2" fill="#5d7078"/>
+      <rect x="194" y="262" width="48" height="8" rx="2" fill="#5d7078"/>
+      <path d="M218 254 c-8 -8 -8 -20 0 -26 c8 6 8 18 0 26 z" fill="#b8522a" stroke="#7a3015" stroke-width="2"/>
+    </g>
+
+    <!-- кованый дорожный ящик -->
+    <g transform="translate(468, 304)">
+      <rect x="0" y="22" width="166" height="102" rx="6" fill="#8ba0a8"/>
+      <rect x="0" y="22" width="166" height="24" rx="4" fill="#5d7078"/>
+      <rect x="22" y="22" width="16" height="102" fill="#9c411f"/>
+      <rect x="128" y="22" width="16" height="102" fill="#9c411f"/>
+      <rect x="70" y="36" width="26" height="22" rx="3" fill="#c9964c"/>
+      <circle cx="83" cy="47" r="3" fill="#241c17" stroke="none"/>
+      <circle cx="11" cy="34" r="2.5" fill="#f4ede0" stroke="none"/>
+      <circle cx="155" cy="34" r="2.5" fill="#f4ede0" stroke="none"/>
+      <circle cx="11" cy="112" r="2.5" fill="#f4ede0" stroke="none"/>
+      <circle cx="155" cy="112" r="2.5" fill="#f4ede0" stroke="none"/>
+    </g>
+
+    <!-- запечатанный конверт с сургучной печатью на ящике -->
+    <g transform="translate(500, 266) rotate(-7)">
+      <rect x="0" y="0" width="112" height="72" rx="5" fill="#faf6ee"/>
+      <path d="M2 4 L56 42 L110 4" fill="none" stroke="#9e7a4a" stroke-width="2.8"/>
+      <circle cx="56" cy="40" r="13" fill="#9c411f" stroke="#241c17" stroke-width="2.6"/>
+      <circle cx="56" cy="40" r="7" fill="none" stroke="#f7e6dc" stroke-width="1.8"/>
+    </g>
+
+    <!-- сухая трава у основания -->
+    <g fill="none" stroke="#73754f" stroke-width="3">
+      <path d="M402 426 L392 396 M402 426 L406 392 M402 426 L418 400"/>
+      <path d="M686 418 L678 394 M686 418 L694 390"/>
+    </g>
+  </g>
+</svg>

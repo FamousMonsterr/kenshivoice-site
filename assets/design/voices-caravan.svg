@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
+  <!-- Виньетка раздела «Голоса»: караванная тропа среди барханов, силуэт ржавой башни и четыре металлически окантованных речевых щитка (волна, диалог, книга хроник, строки языков). -->
+  <g stroke="#241c17" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round">
+    <rect width="800" height="500" fill="#efe2c8" stroke="none"/>
+    <rect x="0" y="0" width="800" height="270" fill="#f7eedb" stroke="none"/>
+    <circle cx="400" cy="186" r="118" fill="#faf6ee" stroke="none" opacity="0.62"/>
+
+    <!-- дальний рельеф и ржавая башня -->
+    <path d="M0 320 L110 278 L230 302 L386 254 L536 294 L682 260 L800 288 V500 H0 Z" fill="#d9c6aa" stroke="none"/>
+    <polygon points="366,262 376,204 416,204 424,266" fill="#9c411f" stroke="#241c17" stroke-width="2.6"/>
+    <polygon points="366,262 386,204 396,204 388,262" fill="#5d7078" stroke="none" opacity="0.6"/>
+    <rect x="388" y="218" width="14" height="18" fill="#f7eedb" stroke="#241c17" stroke-width="2"/>
+
+    <!-- караванная тропа среди барханов -->
+    <path d="M0 356 C180 330 360 374 560 342 C660 328 738 338 800 346 V500 H0 Z" fill="#e5ca9f" stroke="none"/>
+    <path d="M0 356 C180 330 360 374 560 342 C660 328 738 338 800 346" fill="none" stroke="#9e7a4a" stroke-width="3"/>
+    <path d="M210 500 C252 440 318 398 378 366 C418 345 434 328 430 308 C438 330 432 350 404 374 C356 414 318 454 294 500 Z" fill="#c79e69" stroke="#9e7a4a" stroke-width="2" opacity="0.72"/>
+
+    <!-- пунктир каравана вдоль тропы -->
+    <path d="M262 480 C306 436 358 396 408 358" fill="none" stroke="#7a3015" stroke-width="3" stroke-dasharray="6 10"/>
+
+    <!-- 1. щиток «дорога / звуковая волна» -->
+    <g transform="translate(64, 72)">
+      <path d="M0 10 h148 l10 10 v76 l-10 10 H52 l-22 22 4 -22 H0 l-10 -10 V20 z" fill="#f7e6dc" stroke="#b8522a" stroke-width="3.6"/>
+      <path d="M26 58 v14 M46 42 v46 M66 50 v30 M86 34 v62 M106 48 v34 M126 58 v14" fill="none" stroke="#9c411f" stroke-width="6.5"/>
+    </g>
+
+    <!-- 2. щиток «перекрёстные реплики в баре» -->
+    <g transform="translate(556, 62)">
+      <path d="M12 0 h152 l10 10 v76 l-10 10 H126 l22 22 -4 -22 H12 l-10 -10 V10 z" fill="#e6ecee" stroke="#5d7078" stroke-width="3.6"/>
+      <path d="M30 32 h94 M30 50 h116 M30 68 h74" fill="none" stroke="#5d7078" stroke-width="6"/>
+      <circle cx="144" cy="32" r="5" fill="#9c411f" stroke="none"/>
+      <circle cx="122" cy="68" r="5" fill="#c9964c" stroke="none"/>
+    </g>
+
+    <!-- 3. щиток «книга хроник» -->
+    <g transform="translate(178, 224)">
+      <path d="M10 0 h136 l10 10 v68 l-10 10 H10 l-10 -10 V10 z" fill="#f7eedb" stroke="#c9964c" stroke-width="3.4"/>
+      <!-- раскрытая книга внутри -->
+      <path d="M78 24 C66 16 48 16 34 22 V66 C48 60 66 60 78 68 C90 60 108 60 122 66 V22 C108 16 90 16 78 24 Z" fill="#faf6ee" stroke="#241c17" stroke-width="2.6"/>
+      <line x1="78" y1="24" x2="78" y2="68" stroke="#241c17" stroke-width="2.4"/>
+      <path d="M44 34 h22 M44 46 h20 M90 34 h22 M90 46 h18" fill="none" stroke="#9e7a4a" stroke-width="3"/>
+    </g>
+
+    <!-- 4. щиток «девять языков» -->
+    <g transform="translate(466, 214)">
+      <path d="M10 0 h148 l10 10 v72 l-10 10 H10 l-10 -10 V10 z" fill="#ecece0" stroke="#73754f" stroke-width="3.4"/>
+      <g fill="#73754f" stroke="none">
+        <rect x="26" y="24" width="32" height="10" rx="2"/>
+        <rect x="68" y="24" width="32" height="10" rx="2" fill="#9c411f"/>
+        <rect x="110" y="24" width="32" height="10" rx="2"/>
+        <rect x="26" y="42" width="32" height="10" rx="2" fill="#5d7078"/>
+        <rect x="68" y="42" width="32" height="10" rx="2"/>
+        <rect x="110" y="42" width="32" height="10" rx="2" fill="#c9964c"/>
+        <rect x="26" y="60" width="32" height="10" rx="2" fill="#c9964c"/>
+        <rect x="68" y="60" width="32" height="10" rx="2" fill="#5d7078"/>
+        <rect x="110" y="60" width="32" height="10" rx="2"/>
+      </g>
+    </g>
+
+    <!-- соединительные штрихи-маршруты между щитками -->
+    <path d="M222 140 C294 140 318 168 336 220" fill="none" stroke="#9c411f" stroke-width="2.6" stroke-dasharray="5 7"/>
+    <path d="M556 126 C512 132 498 166 516 210" fill="none" stroke="#5d7078" stroke-width="2.6" stroke-dasharray="5 7"/>
+  </g>
+</svg>

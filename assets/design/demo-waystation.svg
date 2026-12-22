@@ -1,0 +1,92 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500">
+  <!-- Виньетка раздела «Демо»: пустынный постоялый двор у дороги, плоские столовые горы, навес из ржавых листов, стойка с двумя железными кружками, катана и звуковые дуги. -->
+  <g stroke="#241c17" stroke-width="3.2" stroke-linecap="round" stroke-linejoin="round">
+    <rect width="800" height="500" fill="#f7eedb" stroke="none"/>
+    <!-- палящее солнце и дымка горизонта -->
+    <rect x="0" y="180" width="800" height="140" fill="#efe2c8" stroke="none"/>
+    <circle cx="152" cy="116" r="64" fill="#faf6ee" stroke="none" opacity="0.92"/>
+    <circle cx="152" cy="116" r="42" fill="#e5ca9f" stroke="none" opacity="0.45"/>
+
+    <!-- дальние плоские столовые горы и барханы -->
+    <polygon points="0,310 0,248 64,238 118,196 226,196 266,242 356,238 410,204 498,204 548,256 690,246 800,224 800,310" fill="#d9c6aa" stroke="none"/>
+    <path d="M0 248 L64 238 L118 196 L226 196 L266 242 L356 238 L410 204 L498 204 L548 256" fill="none" stroke="#a68e6c" stroke-width="2.4"/>
+
+    <!-- пустынная почва и колея -->
+    <path d="M0 302 C180 286 380 318 590 294 C680 284 745 292 800 298 V500 H0 Z" fill="#e5ca9f" stroke="none"/>
+    <path d="M0 302 C180 286 380 318 590 294 C680 284 745 292 800 298" fill="none" stroke="#9e7a4a" stroke-width="3"/>
+    <path d="M0 374 C160 356 320 398 540 372 C650 358 730 372 800 364 V500 H0 Z" fill="#d6b482" stroke="none"/>
+    <path d="M0 440 C220 426 420 456 660 434 L800 428 V500 H0 Z" fill="#c79e69" stroke="none" opacity="0.55"/>
+
+    <!-- сухой пустынный кустарник слева -->
+    <g fill="none" stroke="#73754f" stroke-width="3">
+      <path d="M84 374 L74 342 M84 374 L86 336 M84 374 L98 346 M84 374 L64 356"/>
+      <path d="M198 416 L190 394 M198 416 L204 390 M198 416 L212 398"/>
+    </g>
+
+    <!-- постоялый двор: навес из ржавого металла справа -->
+    <!-- задняя стена и стальные балки -->
+    <rect x="444" y="168" width="356" height="222" fill="#8ba0a8" opacity="0.28" stroke="none"/>
+    <rect x="436" y="138" width="22" height="260" fill="#5d7078"/>
+    <rect x="748" y="160" width="22" height="238" fill="#5d7078"/>
+    <!-- поперечина и раскос -->
+    <line x1="458" y1="192" x2="496" y2="148" stroke="#241c17" stroke-width="6"/>
+    <line x1="458" y1="192" x2="496" y2="148" stroke="#8ba0a8" stroke-width="2.5"/>
+
+    <!-- гофрированная крыша навеса -->
+    <polygon points="392,138 800,162 800,192 384,166" fill="#b8522a"/>
+    <path d="M402 146 L798 170 M398 156 L798 180" fill="none" stroke="#7a3015" stroke-width="2.4"/>
+    <!-- клёпки и заплата на крыше -->
+    <polygon points="484,143 564,148 560,176 480,171" fill="#9c411f"/>
+    <circle cx="494" cy="152" r="2.4" fill="#f4ede0" stroke="none"/>
+    <circle cx="552" cy="155" r="2.4" fill="#f4ede0" stroke="none"/>
+    <circle cx="491" cy="164" r="2.4" fill="#f4ede0" stroke="none"/>
+    <circle cx="549" cy="167" r="2.4" fill="#f4ede0" stroke="none"/>
+
+    <!-- подвесной фонарь под навесом -->
+    <line x1="594" y1="176" x2="594" y2="206" stroke="#241c17" stroke-width="3"/>
+    <circle cx="594" cy="224" r="28" fill="#e08a4e" stroke="none" opacity="0.22"/>
+    <rect x="580" y="206" width="28" height="32" rx="4" fill="#faf6ee"/>
+    <rect x="576" y="204" width="36" height="6" rx="2" fill="#5d7078"/>
+    <rect x="576" y="236" width="36" height="6" rx="2" fill="#5d7078"/>
+    <circle cx="594" cy="222" r="6" fill="#e08a4e" stroke="none"/>
+
+    <!-- стойка бара -->
+    <rect x="424" y="302" width="376" height="96" fill="#6f533a"/>
+    <polygon points="406,288 800,288 800,308 406,308" fill="#c9964c"/>
+    <line x1="472" y1="308" x2="472" y2="398" stroke="#4e3824" stroke-width="2.6"/>
+    <line x1="560" y1="308" x2="560" y2="398" stroke="#4e3824" stroke-width="2.6"/>
+    <line x1="650" y1="308" x2="650" y2="398" stroke="#4e3824" stroke-width="2.6"/>
+    <line x1="734" y1="308" x2="734" y2="398" stroke="#4e3824" stroke-width="2.6"/>
+
+    <!-- две железные кружки на стойке -->
+    <g>
+      <rect x="506" y="258" width="26" height="30" rx="3" fill="#8ba0a8"/>
+      <path d="M532 265 h8 a5 5 0 0 1 0 14 h-8" fill="none" stroke="#241c17" stroke-width="3"/>
+      <line x1="506" y1="266" x2="532" y2="266" stroke="#5d7078" stroke-width="2.2"/>
+    </g>
+    <g>
+      <rect x="556" y="262" width="24" height="26" rx="3" fill="#c97d5d"/>
+      <path d="M580 268 h7 a4 4 0 0 1 0 12 h-7" fill="none" stroke="#241c17" stroke-width="3"/>
+    </g>
+
+    <!-- прислонённая катана в ножнах у края стойки -->
+    <g transform="translate(422, 398) rotate(-14)">
+      <path d="M0 0 L8 -144 L16 -144 L10 0 Z" fill="#5d7078"/>
+      <rect x="2" y="-148" width="20" height="6" rx="2" fill="#c9964c"/>
+      <rect x="7" y="-186" width="10" height="38" rx="2" fill="#9c411f"/>
+      <path d="M7 -176 h10 M7 -166 h10 M7 -156 h10" stroke="#241c17" stroke-width="2"/>
+    </g>
+
+    <!-- расходящиеся звуковые дуги в сухой воздух -->
+    <g fill="none" stroke-width="5.2">
+      <path d="M364 218 a40 40 0 0 0 0 54" stroke="#9c411f"/>
+      <path d="M332 194 a74 74 0 0 0 0 102" stroke="#5d7078"/>
+      <path d="M296 170 a108 108 0 0 0 0 150" stroke="#c9964c" opacity="0.78"/>
+    </g>
+
+    <!-- мелкие камни и трещины земли -->
+    <ellipse cx="268" cy="408" rx="22" ry="7" fill="#9e7a4a" stroke="#241c17" stroke-width="2.4"/>
+    <ellipse cx="304" cy="422" rx="11" ry="4.5" fill="#b8986a" stroke="#241c17" stroke-width="2.2"/>
+    <path d="M126 446 h74 M498 438 h106" fill="none" stroke="#9e7a4a" stroke-width="2.4" opacity="0.65"/>
+  </g>
+</svg>
